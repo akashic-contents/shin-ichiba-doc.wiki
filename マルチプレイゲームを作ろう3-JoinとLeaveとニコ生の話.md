@@ -80,8 +80,8 @@ http://site.nicovideo.jp/nicocas/app/
 ## 生主を区別する
 生主にゲームマスター的な役割を持たせるサンプルコードを作ってみましょう。
 ニコ生上でよくあるマルチプレイゲームを踏襲したものを作りました。
-![master](https://media.github.o-in.dwango.co.jp/user/285/files/8b711d00-af19-11e9-9d21-c1acc14d48a5)
-![viewer](https://media.github.o-in.dwango.co.jp/user/285/files/890ec300-af19-11e9-8e9d-e5a5987b5f01)
+![master](images/create_multiplay/03-02.png)
+![viewer](images/create_multiplay/03-03.png)
 
 
 見た目はやや残念ですが、放送者が募集役、それ以外の人が参加する、という **最近のニコ生でありがちなシーン** を再現しました。
