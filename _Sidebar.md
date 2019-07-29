@@ -4,6 +4,6 @@
 
 # コンテンツ制作
 ## マルチプレイゲームを作ろう
-- 1
-- 2
-- 3:[JoinとLeaveとニコ生の話](https://github.com/akashic-contents/shin-ichiba-doc/wiki/%E3%83%9E%E3%83%AB%E3%83%81%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%863-Join%E3%81%A8Leave%E3%81%A8%E3%83%8B%E3%82%B3%E7%94%9F%E3%81%AE%E8%A9%B1)
++ 移設準備中
++ 移設準備中
++ [JoinとLeaveとニコ生の話](https://github.com/akashic-contents/shin-ichiba-doc/wiki/%E3%83%9E%E3%83%AB%E3%83%81%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%863-Join%E3%81%A8Leave%E3%81%A8%E3%83%8B%E3%82%B3%E7%94%9F%E3%81%AE%E8%A9%B1)
