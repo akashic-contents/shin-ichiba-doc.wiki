@@ -112,7 +112,7 @@ https://github.com/akashic-contents/with-game-master
 ニコ生のみを想定するなら関係ありませんが、以後誰がjoinしてもこの処理は行われません。最初の一度だけです。
 そしてこの処理の中で、Joinした人のIDをゲームマスターのIDとして覚え、以後使うようにします。
 
-```
+```ts
 // 一番最初にJoinした人を覚える変数
 let gameMasterId = null;
 
@@ -123,7 +123,7 @@ g.game.join.addOnce((e) => {
 
 あとはゲームのメインループ内でこの値の変化をチェックし、nullじゃなくなったときに募集を開始すればいいわけです。gameStatus、つまりゲームの状態を初期化(initializing)に進めます。
 
-```
+```ts
 // 毎フレーム呼び出される処理。ゲームステータスで分岐する
 function mainLoop() {
     if (gameStatus === "gameMasterWaiting") {
@@ -140,7 +140,7 @@ function mainLoop() {
 onGameMasterArrive()の中は大まかに以下のようになっていて、自分がゲームマスターなのかどうかによって参加締め切りボタンか参加ボタンのいずれかを出しています。
 またこの時に画面のテキストも変えています。
 
-```
+```ts
 function onGameMasterArrive() {
     // 自分のIDがゲームマスターIDかどうかで分岐。ここはローカル処理
     if (g.game.selfId === gameMasterId) {
@@ -168,7 +168,7 @@ function onGameMasterArrive() {
 
 となります。例えば、マスター側のボタン、参加締め切りボタンが押された時の処理を抜き出してみます。
 
-```
+```ts
 closeButton.pointDown.add(() => {
     scene.remove(closeButton);
 
@@ -184,7 +184,7 @@ closeButton.pointDown.add(() => {
 さて、raiseEventについては[公式ドキュメント](https://akashic-games.github.io/tutorial/v2/multiplay/each-player.html#raise-event)にも説明がありますが少しみてみましょう。
 ローカル処理のなかで全体へ影響を及ぼしたくなった場合は、raiseEventで全員にイベントを送信するのがAkashicの流儀です。以下に受信側のコードを貼っていきます。
 
-```
+```ts
 // raiseEventを処理するところ。raiseEvent時につけたmessage名で処理を分岐する
 scene.message.add((ev) => {
     if (ev.data.message === "EntryClosed") {
