@@ -1,3 +1,5 @@
+**このページの情報は古くなっています。最新の情報は https://akashic-games.github.io/shin-ichiba/ を参照してください。**
+
 # JoinとLeaveの話
 ## JoinとLeave
 Akashicの世界では、プレイヤーはゲームにJoin（参加）している状態とLeave（離脱）している状態の二つが存在します。
